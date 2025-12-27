@@ -1,0 +1,89 @@
+{
+  "users": {
+    "UID": "user_id",
+    "first_name": "First Name",
+    "last_name": "Last Name",
+    "email": "user@gmail.com",
+    "age": "",
+    "profile_image_url": ""
+
+  },
+  "user_profile_details": {
+    "UID": "user_id",
+    "target_goal": "",
+    "learningStyle": {
+      "visual": true,
+      "audio": false,
+      "practice": true
+    },
+    "timePerWeek": 300,
+    "motivationStyle": {
+      "streaks": true,
+      "rewards": false
+    },
+    "loopyAvatarId": "loopy-classic-v2",
+    "toolPreferences": {
+      "Lessons": true,
+      "Quizzes": true,
+      "VideoLessons": false,
+      "RoleplayMode": true
+    }
+  },
+  "user_analytics": {
+    "UID": "user_id",
+    "totalXP": 1540,
+    "currentCoins": 250,
+    "currentStreak": 14,
+    "totalStudyTime": 720,
+    "dailyGoalPlanner": {
+      "review_cards_completed": 15,
+      "review_cards_target": 20,
+      "lesson_completed": 1,
+      "lesson_target": 1
+    }
+  },
+  "notes_and_schedules": [
+    {
+      "collection": "notes",
+      "path": "artifacts/mindloop-app-v2/users/user-101/notes/note-A1",
+      "document_id": "note-A1",
+      "data": {
+        "title": "Angular Signal: Behavior",
+        "frontContent": "How are Angular Signals different from Observables in their default behavior?",
+        "backContent": "Signals are inherently synchronous, reactive, and always have a value. Observables are asynchronous streams that may complete or error.",
+        "tags": [
+          "Angular",
+          "Signals"
+        ],
+        "isAIGenerated": true,
+        "linkedLessonId": "lesson-L005"
+      },
+      "review_schedules": {
+        "nextReviewDate": "2025-10-04T10:00:00Z",
+        "eFactor": 2.5,
+        "repetitions": 3,
+        "interval": 7,
+        "lastReviewed": "2025-09-27T10:00:00Z"
+      }
+    }
+  ],
+  "user_path_progress": {
+    "uid": "user_id",
+    "currentLessonIndex": 12,
+    "completedLessons": [
+      "lesson-L001",
+      "lesson-L002",
+      "lesson-L003",
+      "lesson-L004",
+      "lesson-L005",
+      "lesson-L006",
+      "lesson-L007",
+      "lesson-L008",
+      "lesson-L009",
+      "lesson-L010",
+      "lesson-L011",
+      "lesson-L012"
+    ],
+    "progressPercentage": 12.0
+  }
+}

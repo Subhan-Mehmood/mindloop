@@ -1,0 +1,450 @@
+user: [{
+	UID: "",
+	email: "",
+	username: '''
+	name: "",
+	age: "",
+	loopy_avatar: "",
+	preferences: {
+		learning_goal: "visual/auditory/practice",
+		time_per_week: "",
+		time_per_day: "",
+		motivation: 'streaks/rewards/feedback',
+	}
+	tools_preference: {
+		tool1: true/false,
+		tool2: true/false,
+		...
+	}
+	courseID: [],
+	streak_counter: 0,
+	total_XP: 0,
+	badges_earned: 0,
+	badges_earned_list: [],
+	diamonds: 0,
+	study_time: [{
+		date: '',
+		minutes: ''	
+	}],
+	analytics: {
+		pronunciation: 0%,
+		fluency: 0%,
+		grammer: 0%,
+		vocabulary: 0%,
+		fillers: 0%,
+	}
+	unlocked_loopy_personalization_skins: [],
+	selected_loopy_personalization_skins: '',
+	unlocked_loopy_personalization_personality: [],
+	selected_loopy_personalization_personality: '',
+	friends: [uid],
+	request_sent: [uid],
+	request_recieved: [uid],
+	study_roon: 'id',
+	playlist: [audiolessons_ids]
+}]
+
+loopy_chat_history: [{
+	UID: '',
+	history: [{
+		time: '',
+		type: 'text'
+		question: '',
+		response: '',
+	}, {
+		time: '',
+		type: 'media'
+		media_url: '',
+		response: '',
+	}, {
+		time: '',
+		type: 'call'
+		duration: 0,
+		status: 'missed/recieved/incomming etc'
+	}]
+}]
+
+courses: [{
+	ID: ''
+	name: ''
+	media: [{media_url, type: 'image/pdf'}],
+	no_of_lessons: '',
+	no_of_lessons_completed: ''
+	lessons: [{
+		lessonID: '',
+		lessonProgress: '',	
+	}]	
+	community_marketplace: false
+}]
+
+lessons: [{
+	ID: '',
+	type: "lesson",
+	lesson_heading: '',
+	lesson_paragraphs: ["",""]
+	sub_topics: [{
+		topic_name: '',
+		pointers: ["",""] 
+	}]
+	key_concepts: ["", ""]
+},{
+	ID: '',
+	type: "quiz_mcq",
+	no_of_questions: 0,
+	list: [{
+		question: '',
+		optionA: '',
+		optionB: '',
+		optionC: '',
+		optionD: '',
+		correctOption: 'A/B/C/D'
+	}]
+},{
+	ID: '',
+	type: "quiz_TF",
+	no_of_questions: 0,
+	list: [{
+		question: '',
+		correctOption: 'True/False'
+	}]
+},{
+	ID: '',
+	type: "quiz_short_ans",
+	no_of_questions: 0,
+	list: [{
+		question: '',
+		correctAns: ''
+	}]
+},{
+	ID: '',
+	type: "flashcard",
+	no_of_questions: 0,
+	topic_name: ''
+	questions: [{
+		question: '',
+		answer: '',
+	}]
+},{
+	ID: '',
+	type: "practice_test",
+},{
+	ID: '',
+	type: "step_by_step_solver",
+	heading: '',
+	question: '',
+	steps: ["",""]
+	solution: ''
+},{
+	ID: '',
+	type: "video_lesson",
+	topic_name: '',
+	video_url: '',
+	captions: [{
+		timestamp: '',
+		caption: ''
+	}]
+},
+{
+	ID: '',
+	type: "audio_lesson",
+	topic_name: '',
+	audio_url: '',
+	captions: [{
+		timestamp: '',
+		caption: ''
+	}]
+},{
+	ID: '',
+	type: "mind_map",
+	topic_name: '',
+	idea: {[
+		subidea: '',
+		details: ["", ""]
+	]}
+},{
+	ID: '',
+	type: "story_mode",
+	topic_name: "",
+	story: '',
+	paths: [{
+		path: "",
+		desc: ""	
+	}]
+},{
+	ID: '',
+	type: "real_life_examples",
+	image_url: ''
+	tips: ["",""]
+},{
+	ID: '',
+	type: "infographics",
+	topic_name: '',
+	cards: [{
+		topic: '',
+		desc: ''
+	}]
+},{
+	ID: '',
+	type: "timeline",
+	topic_name: '',
+	card: [{
+		time_year: '',
+		time_month: '',
+		heading: '',	
+		desc: ''
+	}]
+	 
+},{
+	ID: '',
+	type: "flowchart",
+	topic_name: '',
+	plant_uml_code: ""
+},{
+	ID: '',
+	type: "knowledge_web",
+	image_url: "",
+},{
+	ID: '',
+	type: "matching_game,
+	cards: [{
+		guess: "",
+		match: ""
+	}]
+},{
+	ID: '',
+	type: "fill_in_the_blank",
+	no_of_questions: 0,
+	list: [{
+		question: '',
+		correctAns: ''
+	}]
+},{
+	ID: '',
+	type: "timed_challenge",
+	total_time_min: '',
+	no_of_questions: 0,
+	list: [{
+		question: '',
+		optionA: '',
+		optionB: '',
+		optionC: '',
+		optionD: '',
+		correctOption: 'A/B/C/D'
+	}]
+},{
+	ID: '',
+	type: "dialogue_podcast",
+	text: '',
+},{
+	ID: '',
+	type: "STT_learning",
+	text: '',
+},{
+	ID: '',
+	type: "pronunciation",
+	topic_name:
+	text: ""
+	phonic_breakdown: "",
+},{
+	ID: '',
+	type: "poem_generator",
+	topic_name: "",
+	duration:
+	verses: ["",""]
+	audio_url: ""
+},{
+	ID: '',
+	type: "roleplay_debate",
+	topic_name: "",
+	question: ""
+	time_allowed_min: ''
+},{
+	ID: '',
+	type: "roleplay_interview",
+	topic_name: "",
+	question: ""
+},{
+	ID: '',
+	type: "teach_back_mode",
+	topic_name: "",
+	question: ""
+},{
+	ID: '',
+	type: "challenge_builder",
+	no_of_questions: 0,
+	list: [{
+		question: '',
+		optionA: '',
+		optionB: '',
+		optionC: '',
+		optionD: '',
+		correctOption: 'A/B/C/D'
+	}]
+},{
+	ID: '',
+	type: "case_studies",
+	heading: '',
+	case_study_heading: ""
+	paragraphs: ["",""]
+	key_questions: ["", ""]
+	learning_objectives: ["", ""]
+	
+},{
+	ID: '',
+	type: "mini_project",
+	project_heading: '',
+	project_question: ''
+},{
+	ID: '',
+	type: "real_life_simulation",
+	case_study_name: "",
+	topic_name: "",
+	paras: [""],
+	heading: {
+		name: '',
+		pointers: ["", "",]
+	}
+	questions: [{
+		question: "",
+		optionOne: "",
+		optionTwo: "",
+		questionOne: [{
+			question: "",
+			optionOne: "",
+			optionTwo: ""
+		}]
+		questionTwo: [{
+			question: "",
+			optionOne: "",
+			optionTwo: ""
+		}]
+	}]
+},{
+	ID: '',
+	type: "analogies_maker",
+	no_of_questions: 0,
+	list: [{
+		question: '',
+		optionA: '',
+		optionB: '',
+		optionC: '',
+		optionD: '',
+		correctOption: 'A/B/C/D'
+	}]
+},{
+	ID: '',
+	type: "smart_summarizer",
+	text: "",
+	summary: ''
+},{
+	ID: '',
+	type: "notebook",
+	subjects: [{
+		name: "",
+		subIdea: [{
+			name: ""
+			subIdeas: ["",""]
+		}]
+	}]
+},{
+	ID: '',
+	type: "study_journal_prompt",
+	question: "",
+	desc: ""
+},{
+	ID: '',
+	type: "XP_quest",
+	quest: [{
+		quest_no: '',
+		progress: ''
+	}]
+},{
+	ID: '',
+	type: "mystery_challenge",
+	challenge: [{
+		challenge_no: '',
+		progress: ''
+	}]
+},{
+	ID: '',
+	type: "leaderboard_challenge",
+	no_of_questions: 0,
+	list: [{
+		question: '',
+		optionA: '',
+		optionB: '',
+		optionC: '',
+		optionD: '',
+		correctOption: 'A/B/C/D'
+	}]
+},{
+	ID: '',
+	type: "group_study_room",
+	room: id
+},{
+	ID: '',
+	type: "peer_challenge",
+	peer_id: ''
+},
+{
+	ID: '',
+	type: "review_queue",
+	card: [{
+		lessonID: '',
+		progress: '',
+		priority: '',
+	}]
+}]
+
+loopy_personalization_skins: [{
+	ID: '',
+	loopy_image_url: '',
+	loopy_type: ''
+	emotion: ''
+}]
+
+loopy_personalization_personality: [{
+	ID: '',
+	loopy_type: '',
+	emotion: '',
+}]
+
+badges: [{
+	ID: '',
+	badge_img_url: '',
+}]
+
+loopy_main: [{
+	image_url: "",
+	emotion: ""
+}]
+
+study_room: [{
+	ID: '',
+	joined: [uid]
+	notes: [{
+		uid: '',
+		heading: '',
+		desc: '',
+	}]	
+}]
+
+problemoftheday{
+	ID: '',
+	date: "",
+	heading: '',
+	question: ''
+	top_solvers: [{
+		uid: '',
+		time: ''
+	}]
+}
+daily_goal_planner:[{
+	UID: '',
+	type: "daily_goal_planner",
+	list:[{
+		date_time: ""
+		goal: ""
+	}]
+}]
+

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "696683091179",
+    "project_id": "mindloop-474114",
+    "storage_bucket": "mindloop-474114.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:696683091179:android:c65c9f983736111ec99aae",
+        "android_client_info": {
+          "package_name": "com.asteriq.mindloop_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7LgmN31VRrmO1KbcE_mq2cm07kOaBqr4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

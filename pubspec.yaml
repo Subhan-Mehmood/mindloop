@@ -1,0 +1,47 @@
+name: mindloop_ai
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2 # Using the SDK version you provided
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_riverpod: ^2.5.1
+  smooth_page_indicator: ^1.1.0
+  firebase_core: ^3.1.0
+  google_fonts: ^6.3.2
+  fl_chart: ^1.1.1
+  chewie: ^1.13.0 #video
+  function_tree: ^0.9.1 #graph
+  flutter_flow_chart: ^3.2.3
+  cupertino_icons: ^1.0.8
+  mind_map: ^1.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - assets/images/
+    - assets/icons/
+  fonts:
+    - family: Nunito
+      fonts:
+        - asset: assets/fonts/Nunito.ttf
